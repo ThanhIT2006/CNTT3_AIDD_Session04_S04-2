@@ -1,0 +1,17 @@
+﻿BẢN TRƯỚC (tái dựng từ nội dung todo.js ban đầu đã đọc; chạy trong thư mục tạm)
+
+node todo.js add Đặt phòng họp
+Đã thêm #1: Đặt phòng họp
+[exit 0]
+
+node todo.js done 1
+Đã xong #1: Đặt phòng họp
+[exit 0]
+
+node todo.js list
+#1 [x] Đặt phòng họp
+[exit 0]
+
+node todo.js undone 1
+Cách dùng: node todo.js add "<tên việc>" | list | done <số>
+[exit 1]
